@@ -1,0 +1,9 @@
+{
+  "name": "eisen-matrix",
+  "version": "1.0.0",
+  "description": "タスクを4象限に振り分けて、本当に今やるべきことを可視化。クリックで象限を移動。",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
